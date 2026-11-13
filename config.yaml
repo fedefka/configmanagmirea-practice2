@@ -1,4 +1,4 @@
 package: nano
-repository: https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64
+repository: https://mirror.yandex.ru/mirrors/alpine/v3.22/main/aarch64
 test_mode: false
 filter: ""
